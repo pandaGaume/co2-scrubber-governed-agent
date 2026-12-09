@@ -6,6 +6,10 @@ A distributed graph connects knowledge, AI agents, simulation, human authority a
 
 **One graph, from knowledge to physical execution. The more something thinks, the less it may touch.**
 
+▶ Video, built for the NVIDIA AI Hackathon 2026: https://www.youtube.com/watch?v=7XiOW5r4Mns
+
+The broker that governs what the agent may request: [mcp-broker](https://github.com/pandaGaume/mcp-broker).
+
 ![Lunar habitat used as the setting of the demonstration](dashboard/moon-night-card.png)
 
 ## What the demonstration contains
